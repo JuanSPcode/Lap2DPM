@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="?attr/colorSurface"
+    android:paddingVertical="10dp">
+
+    <!-- Indicador de color lateral -->
+    <View
+        android:id="@+id/indicadorPrestamo"
+        android:layout_width="4dp"
+        android:layout_height="0dp"
+        android:background="@color/md_theme_primary"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Nombre del artículo -->
+    <TextView
+        android:id="@+id/tvArticuloPrestamo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="8dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:text="Artículo"
+        android:textColor="@color/md_theme_onSurface"
+        android:textSize="15sp"
+        android:fontFamily="sans-serif-medium"
+        app:layout_constraintEnd_toStartOf="@+id/btnMarcarDevuelto"
+        app:layout_constraintStart_toEndOf="@+id/indicadorPrestamo"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@+id/tvPersonaPrestamo" />
+
+    <!-- Nombre de la persona -->
+    <TextView
+        android:id="@+id/tvPersonaPrestamo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="8dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:text="👤 Persona"
+        android:textColor="@color/md_theme_onSurfaceVariant"
+        android:textSize="13sp"
+        app:layout_constraintEnd_toStartOf="@+id/btnMarcarDevuelto"
+        app:layout_constraintStart_toEndOf="@+id/indicadorPrestamo"
+        app:layout_constraintTop_toBottomOf="@+id/tvArticuloPrestamo"
+        app:layout_constraintBottom_toTopOf="@+id/tvFechasPrestamo" />
+
+    <!-- Fechas de préstamo y devolución -->
+    <TextView
+        android:id="@+id/tvFechasPrestamo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginBottom="4dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:text="📅 Prestado: -- | Devolver: --"
+        android:textColor="@color/md_theme_secondary"
+        android:textSize="12sp"
+        app:layout_constraintEnd_toStartOf="@+id/btnMarcarDevuelto"
+        app:layout_constraintStart_toEndOf="@+id/indicadorPrestamo"
+        app:layout_constraintTop_toBottomOf="@+id/tvPersonaPrestamo"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+    <!-- Botón Marcar como devuelto -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnMarcarDevuelto"
+        style="@style/Widget.Material3.Button.OutlinedButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="12dp"
+        android:text="Devuelto"
+        android:textAllCaps="false"
+        android:textSize="12sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Divisor -->
+    <View
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:background="@color/md_theme_outlineVariant"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/indicadorPrestamo" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

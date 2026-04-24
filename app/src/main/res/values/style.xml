@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Text" />
+    <style name="Text.title">
+        <item name="android:textSize">22sp</item>
+        <item name="android:textColor">@color/md_theme_error_highContrast</item>
+    </style>
+
+</resources>

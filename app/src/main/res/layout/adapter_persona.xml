@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="?attr/colorSurface"
+    android:paddingVertical="8dp">
+
+    <!-- Ícono de persona -->
+    <ImageView
+        android:id="@+id/icPersona"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="16dp"
+        android:src="@drawable/user"
+        android:tint="@color/md_theme_primary"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Nombre de la persona -->
+    <TextView
+        android:id="@+id/tvNombrePersona"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="8dp"
+        android:text="Nombre Persona"
+        android:textSize="15sp"
+        android:textColor="@color/md_theme_onSurface"
+        android:fontFamily="sans-serif-medium"
+        android:ellipsize="end"
+        android:maxLines="1"
+        app:layout_constraintEnd_toStartOf="@+id/btnEditPersona"
+        app:layout_constraintStart_toEndOf="@+id/icPersona"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@+id/tvContactoPersona" />
+
+    <!-- Número de contacto -->
+    <TextView
+        android:id="@+id/tvContactoPersona"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginBottom="6dp"
+        android:text="📞 Contacto"
+        android:textSize="13sp"
+        android:textColor="@color/md_theme_onSurfaceVariant"
+        android:ellipsize="end"
+        android:maxLines="1"
+        app:layout_constraintEnd_toStartOf="@+id/btnEditPersona"
+        app:layout_constraintStart_toEndOf="@+id/icPersona"
+        app:layout_constraintTop_toBottomOf="@+id/tvNombrePersona"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+    <!-- Botón Editar -->
+    <ImageButton
+        android:id="@+id/btnEditPersona"
+        style="@style/Widget.Material3.Button.IconButton"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginEnd="4dp"
+        android:contentDescription="Editar"
+        app:srcCompat="@drawable/edit"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/btnDeletePersona"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Botón Eliminar -->
+    <ImageButton
+        android:id="@+id/btnDeletePersona"
+        style="@style/Widget.Material3.Button.IconButton"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginEnd="12dp"
+        android:contentDescription="Eliminar"
+        app:srcCompat="@drawable/delete"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Divisor inferior -->
+    <View
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:background="@color/md_theme_outlineVariant"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/icPersona" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
